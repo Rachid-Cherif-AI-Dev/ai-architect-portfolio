@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-02-21T17:34:49.895865Z",
+  "changes": [
+    {
+      "id": "1",
+      "section": "Line 1",
+      "change_type": "modified",
+      "summary": "Changed: 'Article 5: penalty is 1000€' -> 'Article 5: penalty increased to 5000€'",
+      "risk": "high",
+      "status": "pending"
+    }
+  ]
+}
