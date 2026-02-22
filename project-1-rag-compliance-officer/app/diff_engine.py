@@ -29,14 +29,17 @@ def compute_diff(old_text: str, new_text: str) -> List[RegulatoryChange]:
             summary = f"Changed: '{old_line}' -> '{new_line}'"
 
         changes.append(
-            {
-                "id": str(len(changes) + 1),
-                "section": section,
-                "change_type": change_type,
-                "summary": summary,
-                "risk": "medium",
-                "status": "pending",
-            }
-        )
+    {
+        "id": str(len(changes) + 1),
+        "section": section,
+        "change_type": change_type,
+        "summary": summary,
+        "risk": "medium",
+        "risk_score": 0,
+        "status": "pending",
+        "old_text": old_line,
+        "new_text": new_line,
+    }
+)
 
     return changes
